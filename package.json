@@ -1,0 +1,20 @@
+{
+    "version": "1.0.0",
+    "name": "backup-tar",
+    "license": "MIT",
+    "author": {
+        "name": "supercat1337"
+    },
+    "bin": {
+        "backup-tar": "create-archive.js"
+    },
+    "dependencies": {
+        "glob": "^13.0.6",
+        "minimatch": "^10.2.2",
+        "tar": "^7.5.9"
+    },
+    "type": "module",
+    "repository": {
+        "url": "git+https://github.com/supercat1337/backup-tar.git"
+    }
+}
